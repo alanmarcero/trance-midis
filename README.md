@@ -33,7 +33,3 @@ Later releases, from [Spotify](https://open.spotify.com/artist/25b3yInH8F1O0e3GK
 | Range | D#3 to G#5 |
 | Delay | The original synth has a dotted-8th ping-pong delay at about -17 dB. The MIDI holds only the dry notes, so add a dotted-8th delay on your synth. |
 | Method | Transcribed from a 14-second clip in two independent passes. Notes where the passes disagreed were checked against the audio spectrum. The loop start was corrected by ear in Cubase. |
-
-### Story
-
-*Coming soon.*
