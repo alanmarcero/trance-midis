@@ -1,10 +1,11 @@
 # trance-midis
 
-MIDI files of trance melodies and arps. Each file plays one note at a time on a piano patch. Load it into any synth.
+Transcribed MIDI files, from monophonic trance melodies and arps to full dry General MIDI arrangements.
 
 | File | Artist / track | BPM | Key | Length |
 |---|---|---|---|---|
 | [probspot-together.mid](midis/probspot-together.mid) | Probspot - Together | 136 | Eb minor | 4-bar loop, 4 times |
+| [ty-parr-national-aerobic-championship-theme.mid](midis/ty-parr-national-aerobic-championship-theme.mid) | Ty Parr - National Aerobic Championship Theme | 153.09 | F major / D minor -> G major / E minor | 70 bars (1:49) |
 
 ## Probspot - Together
 
@@ -33,3 +34,21 @@ Later releases, from [Spotify](https://open.spotify.com/artist/25b3yInH8F1O0e3GK
 | Range | D#3 to G#5 |
 | Delay | The original synth has a dotted-8th ping-pong delay at about -17 dB. The MIDI holds only the dry notes, so add a dotted-8th delay on your synth. |
 | Method | Transcribed from a 14-second clip in two independent passes. Notes where the passes disagreed were checked against the audio spectrum. The loop start was corrected by ear in Cubase. |
+
+
+## Ty Parr - National Aerobic Championship Theme
+
+### The track
+
+Theme song from the 1988 Crystal Light National Aerobic Championship television broadcast, also known as "The Champions". Ty Parr performed the vocal version and Dan Slider contributed instrumental versions. For years it circulated mainly from broadcast recordings before getting digital releases and a physical reissue from Enjoy The Ride Records.
+
+### The MIDI
+
+| | |
+|---|---|
+| Tempo | 153.09 BPM (`4/4`, 480 PPQN). |
+| Key | F major / D minor for bars 1-38, modulating up two semitones to G major / E minor for bars 43-70. |
+| Length | 70 bars (108.94 s, 3,930 notes). Spoken announcer intros, roll-call loops, and commercials are omitted. |
+| Format | SMF Format 1, 8 tracks (conductor + 7 active General MIDI channels): lead vocal (`GM 65`), choir (`GM 52`), synth brass (`GM 62`), Hook B lead guitar (`GM 29`), rhythm/finale solo guitar (`GM 27` -> `GM 29`), synth bass (`GM 38`), and Ch 10 GM drums. |
+| Dryness | Holds only dry notes and program changes, with 0 control-change, pitch-wheel, aftertouch, or sysex events. |
+| Method | Transcribed from separated stems of the 1988 broadcast recording across 10 specialist passes and checked against dry `TimGM6mb.sf2` renders. |
